@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- RECOVER Widget Provider -->
+        <receiver
+            android:name=".RECOVERWidget"
+            android:exported="true"
+            android:label="RECOVER CPR">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info" />
+        </receiver>
+
+        <!-- Saved Pages Widget Provider -->
+        <receiver
+            android:name=".SavedPagesWidget"
+            android:exported="true"
+            android:label="Saved Pages">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_saved_pages_info" />
+        </receiver>
+    </application>
+
+</manifest>

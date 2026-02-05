@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VetDrugs Widget</string>
+    <string name="widget_description">RECOVER CPR Emergency Drugs - Quick access to critical drug dosages</string>
+    <string name="widget_saved_pages_description">Saved Pages - Quick access to your saved drug pages</string>
+</resources>
